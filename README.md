@@ -1,6 +1,6 @@
 <div align="center">
 
-# atharv mittal
+# Atharv Mittal
 
 **backend engineer** — building fast, scalable systems with **go** & **python**
 
