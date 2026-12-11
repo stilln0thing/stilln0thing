@@ -19,7 +19,7 @@
 
 ## Experience
 
-Three internships, most recently at Draup — **36 merged PRs** in 10 weeks.
+Four internships, most recently at Draup — **36 merged PRs** in 10 weeks.
 
 <table>
 <tr><td>
@@ -37,6 +37,14 @@ Three internships, most recently at Draup — **36 merged PRs** in 10 weeks.
 
 - Built a real-time **event-ingestion pipeline in Go → ClickHouse**; materialized views precompute time-series metrics — **60–70% faster analytical queries**
 - Provisioned **GCP infra via Terraform** (PostgreSQL + ClickHouse OLAP), serving millions of events/day across behavioral analytics
+
+</td></tr>
+<tr><td>
+
+**Backend Developer Intern · Hi College** `Jul – Sep 2025`
+
+- Designed **gRPC microservices in Go** (Protocol Buffers) for low-latency communication across distributed services
+- Overhauled **Jenkins CI/CD** — automated testing, static analysis, and Docker releases; provisioned **AWS infra** with autoscaling, monitoring, and fault-tolerant configs
 
 </td></tr>
 <tr><td>
@@ -101,15 +109,15 @@ DSA · OS · DBMS · Networks · OOP
 
 ## Competitive programming
 
-**700+ problems solved** across platforms
+**800+ problems solved** across platforms
 
 <a href="https://codeforces.com/profile/Monked_Hermit"><img src="https://img.shields.io/badge/codeforces-specialist%201424-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="codeforces"/></a>
-<a href="https://www.codechef.com/users/inntheloop"><img src="https://img.shields.io/badge/codechef-3%E2%98%85%201700-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="codechef"/></a>
-<a href="https://leetcode.com/u/stilln0thing/"><img src="https://img.shields.io/badge/leetcode-knight%201960-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="leetcode"/></a>
+<a href="https://www.codechef.com/users/inntheloop"><img src="https://img.shields.io/badge/codechef-3%E2%98%85%201712-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="codechef"/></a>
+<a href="https://leetcode.com/u/stilln0thing/"><img src="https://img.shields.io/badge/leetcode-knight%201927-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="leetcode"/></a>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=stilln0thing&hide_border=true&theme=chartreuse-dark" width="60%" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=stilln0thing&hide_border=true&background=0D1117&ring=E66465&fire=E66465&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=9198E1&sideLabels=C9D1D9&dates=6E7681" width="60%" alt="streak"/>
 
 </div>
 
